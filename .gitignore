@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+rl_env/
+env/
+venv/
+
+# Logs & training outputs
+logs/
+tensorboard/
+*.csv
+
+# OS junk
+.DS_Store
+Thumbs.db
