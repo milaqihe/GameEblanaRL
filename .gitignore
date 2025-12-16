@@ -4,8 +4,7 @@ __pycache__/
 
 # Virtual env
 rl_env/
-env/
-venv/
+
 
 # Logs & training outputs
 logs/
